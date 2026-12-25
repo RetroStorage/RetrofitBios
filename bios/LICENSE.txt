@@ -1,0 +1,61 @@
+OPTI4BH-VLB.BIN - MR BIOS 1.60 VLB Edition 1.0 for OPTi 495 (OPTI4BH) boards
+==============================================================================
+
+This 64 KB BIOS image has three parts, under different terms.
+
+
+1. The VLB code (this project's own)
+------------------------------------
+
+The INT 13h hard disk handler (i13.asm), the Storage setup page, the boot
+summary, the POST hooks and the build tools:
+
+    Copyright (C) 2026 Douglar.
+
+Free software under the GNU General Public License, version 2 or (at your
+option) any later version. See COPYING.txt. No warranty.
+
+
+2. The VL-bus IDE chip detection and timing (vlbide.asm)
+--------------------------------------------------------
+
+Written in 2026 by Douglar, and dedicated to the public domain under
+CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): to the
+extent possible under law, the author has given up all copyright and
+related rights in it, worldwide. No warranty.
+
+
+3. MR BIOS 1.60 (everything else)
+--------------------------------
+
+The rest of the image is MR BIOS 1.60 for OPTi 495 boards:
+
+    Copyright (c) 1994 Microid Research Inc., USA.
+
+MR BIOS is NOT free software and is NOT covered by the GPL. Microid
+Research no longer trades, and it did not answer calls or email asking
+about these changes. Its code here is patched to call the new parts, and
+otherwise left as it was. No MR BIOS image is in this repository: you
+supply your own copy. If you hold the rights to MR BIOS and object to
+this project, open an issue on GitHub.
+
+Nothing in this notice grants any right in MR BIOS's code. The source
+and VLBPATCH.COM both make the image from your own copy of the original
+MR BIOS 1.60 (opti4bh.BIN); VLBPATCH.COM carries only the bytes this
+project changes.
+
+
+Source
+------
+
+This repository has the complete source for parts 1 and 2: our code and
+the build scripts. To build, put the original MR BIOS 1.60 image
+at sources/mrbios-opti4bh-1.60/origional/opti4bh.BIN and run
+bash bios/overlay/build.sh (NASM and Perl needed).
+
+
+No warranty
+-----------
+
+A wrong BIOS can stop a board from booting. Keep a programmed copy of
+your original BIOS chip before you flash this one. Use at your own risk.

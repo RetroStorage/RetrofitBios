@@ -1,0 +1,40 @@
+# IBM-compatible fixed entry points in segment F000h
+E05B  # POST
+E2C3  # NMI
+E3FE  # INT 13h fixed disk (XT position)
+E739  # INT 14h
+E82E  # INT 16h
+E987  # INT 09h
+EC59  # INT 13h / 40h diskette
+EF57  # INT 0Eh
+EFD2  # INT 17h
+F065  # INT 10h
+F841  # INT 12h
+F84D  # INT 11h
+F859  # INT 15h
+FE6E  # INT 1Ah
+FEA5  # INT 08h
+FF53  # dummy IRET
+FF54  # INT 05h
+# call/jump tables: T base count (count from the range check before the jump)
+T B5CA C   # B608: call [cs:si+B5CA], al <= 0Bh
+T C523 14  # C570: INT 10h functions, ah < 14h
+T E107 9   # E12B: jmp [cs:si+E107], al <= 8
+T E2C6 8   # E2E7: call [cs:di+E2C6], ah < 8 (INT 1Ah)
+# setup pages (table at 0260h): words 0, 3, 4, 5 of each page are handlers
+5E08 6225  # page 0 @5D52
+380F 3804 3854  # page 1 @365D
+19DC 1F93 1AAE  # page 2 @19A2
+638E 63A0 639F 63AC  # page 3 @6363
+39D4 39E0 39DF 3A04  # page 4 @39B3
+32E3 3354 3349 33B7  # page 5 @3282
+23D9 25BD 242E 2687  # page 6 @231C
+082C 0939 08D3 099C  # page 7 @071A
+0C33 0C7E 0C8E  # page 8 @0BEB
+4F0B 4F6C 4F6B 4FB8  # page 9 @4EA7
+54B1 54B0 54D4  # page 10 @546C
+1001 1052 1016 10F1  # page 11 @0DF8
+5864 5863 58CF  # page 12 @578C
+2174 2167 21C9  # page 13 @2133
+1770 1761 17AF  # page 14 @163C
+3CA6 3CA5  # page 15 @3B9B

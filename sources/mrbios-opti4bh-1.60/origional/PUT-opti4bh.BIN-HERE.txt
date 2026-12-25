@@ -1,0 +1,4 @@
+Put the original MR BIOS 1.60 image for OPTi 495 boards here, named
+opti4bh.BIN (64 KB, MD5 b90eeb5b060557a7d8d5c95e27437a6d), then run:
+bash bios/overlay/build.sh
+It is not included: MR BIOS is Microid Research's. See bios/LICENSE.txt.

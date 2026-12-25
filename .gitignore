@@ -1,0 +1,9 @@
+# BIOS images: MR BIOS isn't ours to share
+*.bin
+*.BIN
+*.rom
+*.ROM
+# built files
+gen/
+*.lst
+*.map
