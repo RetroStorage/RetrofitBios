@@ -6,6 +6,8 @@ Tools that modify an old system BIOS so it handles VL-bus IDE cards and big driv
 
 **Status: beta.** It runs on one OPTi 495 board (Am5x86-133) with VL-bus IDE cards, and in 86Box. Nothing else has been tried.
 
+**Expect things to change.** The long-term aim is a general toolset for retrofitting many different BIOSes. Only this one works today. Folders, file names, build steps and settings may all change without notice, so if you build on this, note the commit you used.
+
 ## What the VLB Edition adds
 
 - **Its own INT 13h for hard disks:** drives over 8.4 GB (EBIOS) and over 128 GiB (LBA48), block mode and 32-bit transfers. Translation is Auto, CHS, revised ECHS or LBA, set for each drive.
