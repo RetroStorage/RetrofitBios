@@ -22,6 +22,22 @@ It needs a 386 or later.
 
 **What it drops:** the hard disk Format utility, the 47 drive types, and floppies 2 and 3.
 
+## Screenshots
+
+These are from 86Box, with an ATronics 2015PL card and two emulated drives.
+
+**The Storage page**, after `?` has found the drives:
+
+![Storage setup page: floppies, IDE controller settings and a table of four drives](screenshots/storage.png)
+
+**The Summary page**, with the controller, PIO, prefetch and 32-bit settings added:
+
+![Summary setup page](screenshots/summary.png)
+
+**The summary before the boot.** The last two lines come from the test disk, not the BIOS:
+
+![Boot summary: memory, cache, floppies, ROMs, IDE controller and drives](screenshots/boot-summary.png)
+
 ## Make the image
 
 **With the DOS patcher,** on a 386 or later, or in DOSBox:
